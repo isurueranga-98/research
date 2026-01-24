@@ -1,0 +1,8 @@
+custom VM policy
+dynamic VM scaling
+decision making law, and Hight workload 
+benchmark threshold (existing Research Proposal)
+google cloud auto scaling recommendations / NASA nebula /AWS 
+meke prediction walt kiyaka HOST oned kiiyak oned blnn
+
+flow chart ekk penn me step

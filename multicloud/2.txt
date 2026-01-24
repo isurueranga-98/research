@@ -1,0 +1,8 @@
+
+CPU Utilization
+Memory Usage
+Network Bandwidth
+Service Latency
+Throughput
+
+get the average pf the timestep
