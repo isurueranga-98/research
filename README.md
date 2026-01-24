@@ -3,7 +3,8 @@
 This project implements an intelligent Multi-Cloud Resource Manager that uses **Reinforcement Learning (PPO Agent)** and **Long Short-Term Memory (LSTM)** networks to dynamically scale cloud resources. It integrates a **Java-based CloudSim Plus simulation** with a **Python-based AI Brain**.
 
 ## 🚀 Key Features
-*   **Hybrid AI Architecture**: Combines LSTM for workload prediction (optional) and PPO (RL) for decision making.
+*   **Hybrid AI Architecture**: Combines **LSTM-based Forecasting** (Trend Projection) and **PPO (RL)** for proactive decision making.
+*   **Proactive Scaling**: The AI predicts future load (e.g., 1 hour ahead) and scales resources *before* the spike occurs.
 *   **Dynamic Scaling**: Automatically "Scales Up" (provisioning AWS/Edge VMs) or "Scales Down" based on real-time metrics.
 *   **Multi-Cloud Simulation**: Simulates AWS, Azure, GCP, Alibaba, IBM, and Edge environments.
 *   **Real-Time Bridge**: Uses a local REST API (`Flask`) to connect the Java simulation with the Python AI model.
@@ -90,9 +91,10 @@ If you prefer running components individually:
 ### 1. Real-Time Logs
 Check the **Python Server** logs during execution. You should see interaction like this:
 ```
-📥 Received: CPU=92.0, Lat=15.0... -> 🧠 RL Action: 1 (Scale Up)
+LSTM Forecast (T+6): Current CPU=70.0% -> Pred CPU=85.0%
+Input: CPU=70.0% | Proactive Obs: Pred_CPU=85.0% | RL Decision: Scale Up
 ```
-*   **Meaning**: The simulation reported high CPU load, and the RL Agent decided to **Scale Up** (add resources) to prevent SLA violations.
+*   **Meaning**: The AI **Predicted** that CPU will rise to 85% in the next hour. Even though current CPU is only 70%, the RL Agent acted **Proactively** to **Scale Up** now, preventing future slowness.
 
 ### 2. Analysis Graphs (`simulation_analysis.png`)
 *   **Hourly Operational Cost**: Shows the cost fluctuation. The **RL_AGENT** line should generally be lower or more optimized than a static baseline.
