@@ -1,0 +1,12 @@
+com\example\AdvancedMultiCloudSimulation$HostConfiguration.class
+com\example\AdvancedMultiCloudSimulation.class
+com\example\ai\TestConnector.class
+com\example\multicloud\CloudProvider.class
+com\example\multicloud\MultiCloudResourceManager$OptimizationStrategy.class
+com\example\multicloud\MultiCloudResourceManager.class
+com\example\ai\CloudAIConnector.class
+com\example\multicloud\CloudProvider$ProviderType.class
+com\example\AdvancedMultiCloudSimulation$1.class
+com\example\ai\CloudAIConnector$CloudAIResponse$PredictedState.class
+com\example\multicloud\MultiCloudBroker.class
+com\example\ai\CloudAIConnector$CloudAIResponse.class
